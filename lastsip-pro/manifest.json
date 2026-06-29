@@ -1,0 +1,14 @@
+{
+  "name": "The Last Sip",
+  "short_name": "Last Sip",
+  "description": "Every sip tells a story — order, reserve, and earn rewards at The Last Sip, Gaindakot.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1B0F0B",
+  "theme_color": "#241410",
+  "icons": [
+    { "src": "logo.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
